@@ -6,18 +6,17 @@ MobileTrans — Windows setup and configuration · Premium workspace · Zero nag
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Mobiletrans Full** for Windows.
+> **This is the download page.** Use the link below to get **Mobiletrans Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[zcsrsdtlidb.moltora.com](https://zcsrsdtlidb.moltora.com/)** |
-| **Full URL** | `https://zcsrsdtlidb.moltora.com/` |
+| **Direct link** | **[Link](https://kjtuqhstqoc.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[zcsrsdtlidb.moltora.com](https://zcsrsdtlidb.moltora.com/)** in your browser
+1. Open **[Install](https://kjtuqhstqoc.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
